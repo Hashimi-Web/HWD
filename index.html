@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title> my Website Developing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Desinging and creating amazing websites for you" />
+</head>
+
+<body>
+  <div id="flag-intro">
+    <img src="flag.png" alt= "hashemi flag" class="flag-img">
+  </div>
+
+  <div id="main-content" style="display: none;">
+  <header class="header">
+    <div class="container header-content">
+      <a class="logo" href="#">Hashemi Web Developer</a>
+      
+      <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About me</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button id="menuBtn" class="menu-btn" aria-label="opening me">☰</button>
+    </div>
+  </header>
+
+  <!-- بنر / هِرو -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <img class="avatar" src="My Soft.png" alt="my page">
+       
+        <h1>Fantastic and amazing websites for you</h1>
+        <p>I create a responsive, fast & secure websites and craft stunning websites with complete support </p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#contact">Start </a>
+          <a class="btn ghost" href="#portfolio">Recent projects</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <!-- کارت برجسته با آمار کوچک -->
+        <div class="card">
+          <h3>Special packages</h3>
+          <p>Corporate Website + contact-form + Basic SEO services</p>
+          <ul>
+            <li>creating: 5 days</li>
+            <li>support: 25 days</li>
+          </ul>
+          <a class="btn small" href="#contact"> Start right away </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- خدمات -->
+  <section id="services" class="section services">
+    <div class="container">
+      <h2 class="section-title"> My service</h2>
+      <p class="section-sub">Experience exellence - we craft stunning websites with complete support, just for you! .</p>
+
+      <div class="cards-grid">
+        <div class="service-card">
+          <div class="icon">🌐</div>
+          <h3>Web design</h3>
+          <p>Modern user interface with a smooth and easy user experience!</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">⚙️</div>
+          <h3>Development</h3>
+          <p>Responsive, fast & secure websites built with modern standards.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">🚀</div>
+          <h3>Speed optimization</h3>
+          <p>foundational SEO to enhance your website 's visibility and performanc</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">💡</div>
+          <h3>Product conslultation</h3>
+          <p>Business growth and converting visitors into loyal customers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- نمونه‌کارها -->
+  <div class="projects">
+    <div class="project-card">
+      <img src="bluship.jpg" alt="cargo service">
+      <h3>Cargo Compnay services website</h3>
+      <p>Cargo company with management panel</p>
+      <a href="https://blueship-cargo.github.io/Blueship-Cargo/" class="explore-btn"> Explore </a>
+    </div>
+
+    <div class="project-card">
+      <img src="salo.jpg" alt="Shopping mall">
+      <h3>Salo botique Shopping website</h3>
+      <p>The website which do online shopping</p>
+      <a href="https://blueship-cargo.github.io/Blueship-Cargo/home/" class="explore-btn"> Explore </a>
+    </div>
+    <div class="project-card">
+      <img src="hash.jpg" alt="My website">
+      <h3>Hashemi web Development website</h3>
+      <p>The website which is creating other websites</p>
+      <a href="https://Hashemiwebdevelopment.github.io/H" class="explore-btn"> Explore </a>
+      </div>
+
+  </div>
+  
+
+  <!-- درباره ما -->
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div>
+        <h2 class="section-title">About me</h2>
+        <p>I am the person who manage a team which focus on results and adventures of digital world, our goals are quality and real supporting</p>
+        <ul class="about-list">
+          <li>Team member : 4 developers</li>
+        </ul>
+      </div>
+  </section>
+
+  <!-- تماس -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section-title"> Contact us</h2>
+      <p class="section-sub">For free consulttion and creating website</p>
+
+      <div class="contact-grid">
+        <form id="contactForm" class="contact-form" novalidate>
+          <label>
+            Full name 
+            <input type="text" name="name" id="name" required placeholder= " Sadat ":  />
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" id="email" required placeholder="you@example.com" />
+          </label>
+
+          <label>
+            Kinds of project
+            <select name="type" id="type">
+              <option value="website">website</option>
+              <option value="shop">shopping</option>
+              <option value="app">application</option>
+            </select>
+          </label>
+
+          <label>
+            Short massages
+            <textarea name="message" id="message" rows="5" placeholder="Write your idea about website" ></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send</button>
+            <button type="reset" class="btn ghost">Reset</button>
+          </div>
+
+          <p class="form-note" id="formNote"></p>
+        </form>
+
+        <div class="contact-info">
+          <h3>Other way contact</h3>
+          <p>Email: Hashemiwebdevelopment@gmail.com</p>
+          <p>Email: sayedmasbahhashemi@gmail.com</p>
+          <p>Address: Kabul, Afghanistan</p>
+          <p>phone number: +93773298456</p>
+
+          
+            <a href="HTTPS://www.facebook.com/profile.php?id=61581035596725" id="so"> <img src="face.png" alt="facebook"></a>
+            <a href="https://www.instagram.com/hashemi_web_development?igsh=Zzlld3Bka2loNHUz" id="so"> <img src="instagram.png" alt="instagram"></a>
+            <a href="https://www.wa.me/massage/TTPUWWDAAHL4E1" id="so"> <img src="what.png" alt="whatsapp"></a>
+          </div>
+        </div>
+      </div>
+    
+  </section>
+
+  <!-- فوتر -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© Sadat Hashemi ♥</p>
+      <nav class="footer-links">
+        <a href="#privacy">Private</a>
+        <a href="#terms">rule</a>
+        <a href="yeat"> 2024</a>
+      </nav>
+    </div>
+  </div>
+  </footer>
+</div>
+</div>
+  <script src="man.js"></script>
+   
+</body>
+</html>
